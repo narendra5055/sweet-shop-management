@@ -1,0 +1,16 @@
+{
+  "name": "sweet-shop-management",
+  "version": "1.0.0",
+  "description": "AI Kata Sweet Shop Management System",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watchAll"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
